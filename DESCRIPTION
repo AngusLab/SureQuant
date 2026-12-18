@@ -1,0 +1,22 @@
+Package: surequant
+Type: Package
+Title: What the Package Does (Title Case)
+Version: 0.1.0
+Authors@R: person("Christine", "Berryhill", , "causherm@iu.edu", role = c("aut", "cre"))
+Description: This package analyzes the output of the Kinome IS-PRM data from Skyline. 
+License: `use_mit_license()`
+Encoding: UTF-8
+LazyData: true
+Imports:
+	tidyverse,
+	tidyr,
+	data.table,
+	ggsci,
+	ggplot2,
+	svglite,
+	pheatmap,
+	stringr,
+	RColorBrewer
+Suggests:
+  roxygen2
+RoxygenNote: 7.3.3.9000
